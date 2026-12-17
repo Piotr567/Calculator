@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src = "script.js" defer></script>
+    <title>Kalkulator matematyczny</title>
+</head>
+<body>
+    <div class = "cointainer">
+        <div class="language-switcher">
+            <button class="lang-btn active" onclick="changeLanguage('pl')">PL</button>
+            <button class="lang-btn" onclick="changeLanguage('en')">EN</button>
+        </div>
+        <div class = "calculator">
+            <div class = "window">
+                <div class = "field-memory"></div>
+                <div class = "field-result">0</div>
+            </div>
+            <div class = "buttons"> 
+                <div class = row>
+                    <button class = "percente-symbol">%</button>
+                    <button class = "clear-entry-symbol">CE</button>
+                    <button class = "clear-symbol">C</button>
+                    <button class = "backspace-symbol">⌫</button>
+                </div>
+                <div class = row>
+                    <button class = "inversion-symbol">1/x</button>
+                    <button class = "square-symbol">x²</button>
+                    <button class = "root-symbol">√x</button>
+                    <button class = "division-symbol">÷</button>
+                </div>
+                <div class = row>
+                    <button class = "number">7</button>
+                    <button class = "number">8</button>
+                    <button class = "number">9</button>
+                    <button class = "multiplication-symbol">x</button>
+                </div>
+                <div class = row>
+                    <button class = "number">4</button>
+                    <button class = "number">5</button>
+                    <button class = "number">6</button>
+                    <button class = "substraction-symbol">-</button>
+                </div>
+                <div class = row>
+                    <button class = "number">1</button>
+                    <button class = "number">2</button>
+                    <button class = "number">3</button>
+                    <button class = "addition-symbol">+</button>
+                </div>
+
+                <div class = row>
+                    <button class = "opposite-number">+/-</button>
+                    <button class = "number">0</button>
+                    <button class = "dot-symbol">.</button>
+                    <button class = "result-symbol">=</button>
+                </div>
+            </div>
+    
+        </div>
+    </div>
+    
+    
+</body>
+</html>
